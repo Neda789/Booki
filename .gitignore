@@ -1,0 +1,21 @@
+# General pour projets web
+node_modules/
+vendor/
+.env
+.env.local
+*.log
+dist/
+build/
+
+# Editeur / fichiers systeme
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archives et fichiers temporaires
+*.zip
+*.rar
+*.tmp
+*.bak
